@@ -26,6 +26,7 @@ h1{max-width:1080px;font-size:clamp(24px,3.15vw,37px);line-height:1.18}h1 span{d
 </section>
 <section id="results"><h2>Evaluation</h2>
 <p>We evaluated three classifiers on five datasets using leave-one-subject-out cross-validation. After pretraining on synthetic data, our approach achieved higher mean Macro F1 scores than IMUGPT in all 15 comparisons. After finetuning on real data, the relative performance depended on the classifier and dataset.</p>
+<figure><a href="table_3.png"><img src="table_3.png" alt="Table 3. Mean and standard deviation of Macro F1 for TinyHAR, DeepConvLSTM and SAHAR on PAMAP2, RealWorld, USC-HAD, HAD-AW and MyoGym. The table compares real-only training with pretraining and finetuning for IMUGPT and our method."></a></figure>
 <figure><a href="fig_5.png"><img src="fig_5.png" alt="PAMAP2 Macro F1 for TinyHAR, DeepConvLSTM and SAHAR. Adding motion refinement to adversarial calibration improves finetuned scores by 2.2, 0.3 and 3.4 percentage points, respectively."></a>
 <figcaption>Figure 5. Effect of motion refinement (MR) and adversarial calibration (AC) on PAMAP2. Dashed lines show the real-only and IMUGPT baselines.</figcaption></figure></section>
 <section id="resources"><h2>Code and synthetic data</h2><p>We will release the implementation and generated virtual sensor data on this page upon publication.</p></section>
