@@ -16,7 +16,7 @@ When a simulated foot slides on the ground or floats above a step, the error can
 
 ## Evaluation
 
-We evaluated TinyHAR, DeepConvLSTM, and SAHAR on PAMAP2, RealWorld, USC-HAD, HAD-AW, and MyoGym. After pretraining, our method achieved higher mean Macro F1 than IMUGPT in all 15 model–dataset combinations. Results varied after finetuning on real data. The interactive table on the project page reports both stages alongside real-only training.
+We evaluated TinyHAR, DeepConvLSTM, and SAHAR on PAMAP2, RealWorld, USC-HAD, HAD-AW, and MyoGym. After pretraining, our method achieved higher mean Macro F1 than IMUGPT in all 15 model–dataset combinations. Results varied after finetuning on real data. Figure 5 on the project page shows the ablation study on PAMAP2.
 
 ## Code and data
 
@@ -24,4 +24,4 @@ This repository currently contains the project website and demonstration video. 
 
 ## Local preview
 
-Download the repository and open `index.html` in a browser. Keep `demo.mp4`, `poster.jpg`, and `overview.png` in the same directory. No build step is required.
+Download the repository and open `index.html` in a browser. Keep `demo.mp4`, `poster.jpg`, `fig_5.png`, and `overview.png` in the same directory. No build step is required.
