@@ -23,7 +23,7 @@ h1{max-width:1080px;font-size:clamp(24px,3.15vw,37px);line-height:1.18}h1 span{d
 <p>In the PAMAP2 ablation study, we compared adversarial calibration alone with the same calibration applied after motion refinement. After finetuning on real data, motion refinement improved Macro F1 by 2.2 percentage points for TinyHAR, 0.3 for DeepConvLSTM, and 3.4 for SAHAR.</p>
 <a href="overview.png"><img src="overview.png" alt="Sliding and floating feet are corrected during terrain adaptation. Simulated accelerations are calibrated against real signals and used to train an activity classifier."></a>
 </section>
-<section id="results"><h2>Activity recognition on held-out subjects</h2>
+<section id="results"><h2>Evaluation</h2>
 <p>We evaluated three classifiers on five datasets using leave-one-subject-out cross-validation. After pretraining on synthetic data, our approach achieved higher mean Macro F1 scores than IMUGPT in all 15 comparisons. After finetuning on real data, the relative performance depended on the classifier and dataset.</p>
 <div class="controls"><label>Classifier<select id="model"><option>TinyHAR</option><option>DeepConvLSTM</option><option>SAHAR</option></select></label><label>Training stage<select id="stage"><option>Pretrained</option><option>Finetuned</option></select></label></div>
 <table aria-label="Macro F1 in percent"><thead><tr><th>Dataset</th><th>Real-only</th><th>IMUGPT</th><th>Ours</th></tr></thead><tbody aria-live="polite"></tbody></table>
